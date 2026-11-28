@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 
 
 <link rel="canonical" href="https://cherylchristine.com/">
@@ -369,7 +370,7 @@
 <div class="media" style="background:none" data-reveal><div class="video" data-yt="HNuWHeMzgyQ" data-title="If I Ain't Got You, Cheryl Christine" role="button" tabindex="0" aria-label="Play video: Cheryl Christine performs If I Ain't Got You">
 <img src="https://paymegpt.com/objects/quick-uploads/2/61a8b9ff5bcb1b71.jpg" alt="Cheryl Christine at the piano performing If I Ain't Got You" loading="lazy" width="480" height="360"><span class="play"><svg viewBox="0 0 24 24"><path d="M5 3l16 9-16 9z"/></svg></span></div></div>
 <div><span class="eyebrow" data-reveal>Watch</span><h2 data-reveal>Hear the voice</h2><p data-reveal>Cheryl's take on Alicia Keys' "If I Ain't Got You." Then come hear it in person, with a glass of wine and the harbor at sunset.</p>
-<div class="chips" data-reveal><a class="chip" href="https://open.spotify.com/artist/2Xo7rwdsXw3AvjlxzznTRM" target="_blank" rel="noopener">Listen on Spotify</a><a class="chip" href="https://www.youtube.com/@cherylchristine" target="_blank" rel="noopener">YouTube channel</a><a class="chip" href="music/">Music &amp; songbook</a></div></div></div></section>
+<div class="chips" data-reveal><a class="chip" href="https://open.spotify.com/artist/2Xo7rwdsXw3AvjlxzznTRM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1DB954"/><g fill="none" stroke="#000" stroke-linecap="round"><path d="M5.9 9.1c4.2-1.2 8.9-.9 12.4 1.2" stroke-width="1.9"/><path d="M6.6 12.4c3.5-1 7.4-.7 10.5 1.1" stroke-width="1.6"/><path d="M7.3 15.4c2.9-.8 5.8-.5 8.5.9" stroke-width="1.3"/></g></svg>Listen on Spotify</a><a class="chip" href="https://www.youtube.com/@cherylchristine" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4.4" width="22" height="15.2" rx="4.4" fill="#FF0000"/><path d="M9.8 8.9v6.2l5.4-3.1z" fill="#fff"/></svg>YouTube channel</a><a class="chip" href="music/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#a24a6b" d="M9 3v11.3a3.4 3.4 0 1 0 2 3.1V8h6V3z"/></svg>Music &amp; songbook</a></div></div></div></section>
 
 <section class="panel" style="border-radius:0" data-section="testimonial"><div class="narrow" style="text-align:center">
 <span class="eyebrow" data-reveal>Kind words</span>
@@ -450,7 +451,7 @@ fetch(FEED,{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then
  if(window.ScrollTrigger)ScrollTrigger.refresh();
 }).catch(function(){});
 // lite youtube
-d.querySelectorAll('.video[data-yt]').forEach(function(v){function go(){v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+v.getAttribute('data-yt')+'?autoplay=1&rel=0" title="'+v.getAttribute('data-title')+'" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'}
+d.querySelectorAll('.video[data-yt]').forEach(function(v){function go(){if(v.getAttribute('data-on'))return;v.setAttribute('data-on','1');var id=v.getAttribute('data-yt');v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1&origin='+encodeURIComponent(location.origin)+'" title="'+v.getAttribute('data-title')+'" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';v.insertAdjacentHTML('afterend','<p class="yt-alt"><a href="https://www.youtube.com/watch?v='+id+'" target="_blank" rel="noopener">Video not playing? Watch on YouTube</a></p>')}
  v.addEventListener('click',go);v.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
 // page transitions fallback (when cross-document View Transitions unsupported)
 var vt=('CSSViewTransitionRule' in window);
