@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://cherylchristine.com/private-events/</loc>
+    <lastmod>2026-11-28T16:39:47.188Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://cherylchristine.com/book/</loc>
     <lastmod>2026-11-28T16:39:38.864Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -23,11 +28,6 @@
   <url>
     <loc>https://cherylchristine.com/</loc>
     <lastmod>2026-11-28T16:37:20.090Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://cherylchristine.com/private-events/</loc>
-    <lastmod>2026-11-28T16:22:00.533Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
