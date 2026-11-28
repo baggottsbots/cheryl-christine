@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 
 
 <link rel="canonical" href="https://cherylchristine.com/schedule/">
@@ -445,7 +446,7 @@ fetch(FEED,{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then
  if(window.ScrollTrigger)ScrollTrigger.refresh();
 }).catch(function(){});
 // lite youtube
-d.querySelectorAll('.video[data-yt]').forEach(function(v){function go(){v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+v.getAttribute('data-yt')+'?autoplay=1&rel=0" title="'+v.getAttribute('data-title')+'" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'}
+d.querySelectorAll('.video[data-yt]').forEach(function(v){function go(){if(v.getAttribute('data-on'))return;v.setAttribute('data-on','1');var id=v.getAttribute('data-yt');v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1&origin='+encodeURIComponent(location.origin)+'" title="'+v.getAttribute('data-title')+'" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';v.insertAdjacentHTML('afterend','<p class="yt-alt"><a href="https://www.youtube.com/watch?v='+id+'" target="_blank" rel="noopener">Video not playing? Watch on YouTube</a></p>')}
  v.addEventListener('click',go);v.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
 // page transitions fallback (when cross-document View Transitions unsupported)
 var vt=('CSSViewTransitionRule' in window);
