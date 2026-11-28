@@ -1,38 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://cherylchristine.com/private-events/</loc>
-    <lastmod>2026-11-28T17:50:10.126Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://cherylchristine.com/book/</loc>
-    <lastmod>2026-11-28T17:49:57.264Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://cherylchristine.com/music/</loc>
-    <lastmod>2026-11-28T17:49:40.150Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://cherylchristine.com/about/</loc>
-    <lastmod>2026-11-28T17:49:18.289Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://cherylchristine.com/schedule/</loc>
-    <lastmod>2026-11-28T17:49:02.310Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://cherylchristine.com/</loc>
-    <lastmod>2026-11-28T17:48:54.198Z</lastmod>
+    <lastmod>2026-11-28T18:07:20.942Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://cherylchristine.com/contact/</loc>
-    <lastmod>2026-11-28T17:48:35.445Z</lastmod>
+    <lastmod>2026-11-28T18:06:59.281Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cherylchristine.com/private-events/</loc>
+    <lastmod>2026-11-28T18:06:58.508Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cherylchristine.com/book/</loc>
+    <lastmod>2026-11-28T18:06:57.804Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cherylchristine.com/music/</loc>
+    <lastmod>2026-11-28T18:06:56.901Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cherylchristine.com/about/</loc>
+    <lastmod>2026-11-28T18:06:56.251Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cherylchristine.com/schedule/</loc>
+    <lastmod>2026-11-28T18:06:55.588Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
