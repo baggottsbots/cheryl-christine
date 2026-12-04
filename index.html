@@ -19,6 +19,117 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://cherylchristine.com/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://cherylchristine.com/#cheryl", "name": "Cheryl Christine", "jobTitle": "Pianist, Jazz Vocalist, Flutist and Composer", "url": "https://cherylchristine.com/", "image": ["https://paymegpt.com/objects/quick-uploads/2/4d06a03881e930ed.jpg", "https://paymegpt.com/objects/quick-uploads/2/3eefefcb30d7bdcf.jpg", "https://paymegpt.com/objects/quick-uploads/2/fa2a70135bb206ac.jpg", "https://paymegpt.com/objects/quick-uploads/2/98c006b344e1b8e6.jpg"], "telephone": "+1-843-384-7730", "email": "ccheryls88@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Hilton Head Island", "addressRegion": "SC", "addressCountry": "US"}, "homeLocation": {"@type": "Place", "name": "Hilton Head Island, South Carolina"}, "knowsAbout": ["Jazz", "Great American Songbook", "Piano", "Flute", "Big Band", "Cabaret"], "sameAs": ["https://www.facebook.com/cherylchristine88", "https://open.spotify.com/artist/2Xo7rwdsXw3AvjlxzznTRM", "https://www.youtube.com/@cherylchristine"]}</script>
+<script>document.documentElement.className+=' js';setTimeout(function(){document.documentElement.classList.add('hero-in')},4500)</script>
+<style id="home-v2">/* ===== Home v2: styles for the home page only. Shared styles above are untouched. ===== */
+main{overflow-x:clip}
+main h2{font-size:clamp(2.3rem,5vw,3.9rem)}
+a:focus-visible,button:focus-visible,.video:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding:.08em .05em .17em;margin:-.08em -.05em -.17em}
+.wi{display:inline-block;will-change:transform}
+
+/* video hero */
+.vhero{position:relative;padding:0;color:#fff;background:#17110f;overflow:hidden}
+.hero-media{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#17110f}
+.hm-in{position:absolute;inset:0;background:radial-gradient(120% 90% at 70% 30%,#3a2a22 0%,#17110f 70%);will-change:transform}
+.hm-in video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;transition:opacity 1.6s ease}
+.js .hm-in video{opacity:0}
+.js .hm-in video.on{opacity:1}
+.no-vid .hm-in{background:#17110f url('https://paymegpt.com/objects/quick-uploads/2/518b7f6c763b8756.jpg') center 30%/cover no-repeat}
+
+.vhero-inner{position:relative;width:min(1400px,92vw);margin-inline:auto;padding:44px 0 60px}
+.vhero .eyebrow{color:var(--champ);margin-bottom:1.3rem}
+.vhero-title{font-size:clamp(4.2rem,21vw,7.4rem);line-height:.86;letter-spacing:-.035em;margin:0}
+.vhero-title .hl{display:block;white-space:nowrap}
+.vhero-title .hl+.hl{padding-left:.42em}
+.vhero-title .ch{display:inline-block;will-change:transform}
+.vhero-sub{display:block;font:500 italic clamp(1.2rem,2.1vw,1.75rem)/1.3 var(--serif);letter-spacing:0;color:rgba(255,255,255,.94);margin-top:1.15rem;max-width:30ch;text-shadow:none}
+.vhero-foot{display:grid;gap:24px;margin-top:clamp(20px,3.2vh,38px)}
+.vhero .lead{color:rgba(255,255,255,.86);font-size:1rem;line-height:1.6;margin:0;max-width:54ch}
+.vhero .ctas{display:flex;flex-wrap:wrap;gap:.7rem}
+.vhero .btn-ghost{color:#fff;border-color:rgba(255,255,255,.65);background:rgba(255,255,255,.06);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.vhero .btn-ghost:hover{background:#fff;color:var(--ink)}
+.js .vhero [data-h]{opacity:0}
+.hero-in .vhero [data-h]{opacity:1;transition:opacity .8s ease}
+@media(max-width:860px){.no-vid .hm-in{background-image:url('https://paymegpt.com/objects/quick-uploads/2/4d06a03881e930ed.jpg');background-position:center 20%}}
+@media(min-width:861px){.vhero-inner{padding:clamp(56px,7vw,96px) 0 clamp(64px,8vw,112px)}.vhero-title{font-size:clamp(6rem,11.6vw,12.5rem)}.vhero-title .hl{display:inline-block}.vhero-title .hl+.hl{padding-left:0}.vhero-sub{max-width:none}.vhero-foot{grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:48px}.vhero .lead{font-size:1.14rem;line-height:1.7}}
+
+/* setlist ribbon */
+.mq{background:var(--champ);color:var(--ink);overflow:hidden;padding:17px 0;border-block:1px solid var(--champ-d)}
+.mq-track{display:flex;width:max-content;will-change:transform}
+.mq-group{display:flex;align-items:center;flex:none}
+.mq-group span{font:500 italic clamp(1.45rem,3vw,2.25rem)/1.1 var(--serif);padding:0 .75em;white-space:nowrap}
+.mq-group i{font:400 1.35rem/1 var(--sans);font-style:normal;color:var(--coral)}
+
+/* upcoming shows */
+.shows{background:var(--gray2)}
+.shows .next-grid{gap:22px;margin-top:2.4rem;perspective:1200px}
+.shows .gig-card{border:0;border-radius:22px;box-shadow:0 1px 0 var(--line),0 26px 50px -36px rgba(20,20,20,.4);transition:box-shadow .45s;will-change:transform}
+.shows .gig-card:hover{transform:none;box-shadow:0 1px 0 var(--line),0 36px 60px -32px rgba(168,69,106,.5)}
+.shows .gig-card .gimg{aspect-ratio:4/3;position:relative}
+.shows .gig-card .gimg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,14,16,0) 55%,rgba(20,14,16,.38))}
+.shows .gig-card .gbody{position:relative;gap:16px;padding:0 22px 24px;align-items:flex-start}
+.shows .gig-card .datebox{position:relative;z-index:1;margin-top:-36px;width:68px;padding:11px 0 10px;background:#fff;border:0;box-shadow:0 14px 30px -14px rgba(20,20,20,.45)}
+.shows .gig-card .datebox .m{color:var(--coral)}
+.shows .gig-card .gbody>div:last-child{padding-top:16px;min-width:0}
+.shows .gig-card h3{font-size:1.55rem}
+@media(max-width:860px){.shows .next-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;gap:14px;margin-inline:-4vw;padding:6px 4vw 28px;scrollbar-width:none}.shows .next-grid::-webkit-scrollbar{display:none}.shows .gig-card{flex:0 0 min(80vw,340px);scroll-snap-align:center}}
+
+/* welcome */
+.welcome .split{grid-template-columns:1.02fr .98fr}
+.collage{position:relative}
+.c-main{position:relative;border-radius:22px;overflow:hidden;background:var(--gray)}
+.c-main img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.c-side{position:absolute;right:0;bottom:0;width:42%;border-radius:200px 200px 16px 16px;overflow:hidden;border:8px solid #fff;background:var(--gray);box-shadow:0 30px 60px -30px rgba(20,20,20,.55);will-change:transform}
+.c-side img{width:100%;height:auto;aspect-ratio:4/5.4;object-fit:cover;object-position:center 20%}
+.c-badge{position:absolute;left:14px;bottom:14px;background:#fff;border-radius:14px;padding:13px 17px;box-shadow:0 18px 40px -18px rgba(0,0,0,.4);font-size:.85rem;line-height:1.35}
+.c-badge b{display:block;font:600 1.6rem/1 var(--serif);font-variant-numeric:tabular-nums}
+.welcome .more{font-weight:600;border-bottom:1px solid currentColor;padding-bottom:3px}
+.welcome .more:hover{text-decoration:none;color:var(--ink)}
+@media(max-width:860px){.welcome .split{grid-template-columns:1fr}.c-side{border-width:6px}}
+
+/* quote band */
+.band{height:clamp(460px,78vh,760px)}
+.band blockquote{font-size:clamp(1.7rem,3.8vw,3.1rem);line-height:1.25}
+
+/* watch */
+.watch{position:relative;overflow:hidden;background:var(--ink);color:#fff}
+.watch::before{content:"";position:absolute;left:50%;top:46%;width:min(1100px,120vw);aspect-ratio:1/1;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(217,139,163,.3),rgba(217,139,163,0));pointer-events:none}
+.watch .head{position:relative;text-align:center;width:min(720px,92vw);margin:0 auto 2.6rem}
+.watch .eyebrow{color:var(--champ)}
+.watch h2{font-size:clamp(2.7rem,6.6vw,5.2rem)}
+.watch .head p{color:rgba(255,255,255,.78);margin:0}
+.watch .stage{position:relative;width:min(1080px,92vw);margin-inline:auto}
+.watch .video{border-radius:22px;box-shadow:0 50px 110px -44px rgba(217,139,163,.55),0 0 0 1px rgba(255,255,255,.09);will-change:transform}
+.watch .video .play{background:var(--champ)}
+.watch .video .play svg{fill:var(--ink)}
+.watch .video .play::before{content:"";position:absolute;inset:-12px;border-radius:50%;border:1px solid rgba(246,214,222,.65);animation:ring 2.4s ease-out infinite}
+@keyframes ring{0%{transform:scale(.86);opacity:.9}100%{transform:scale(1.35);opacity:0}}
+.watch .chips{position:relative;justify-content:center;margin-top:2.2rem;padding-inline:4vw}
+.watch .chip{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.13);color:#fff}
+.watch a.chip:hover{text-decoration:none;background:rgba(255,255,255,.15)}
+.watch .yt-alt a{color:var(--champ)}
+
+/* kind words */
+.kind{text-align:center}
+.kind .mark{display:block;height:.58em;font:600 9rem/1 var(--serif);color:var(--champ-d)}
+.kind .quote{font-size:clamp(1.6rem,3.4vw,2.6rem)}
+
+/* booking call to action */
+.cta-final{padding-top:0}
+.cta-card{position:relative;overflow:hidden;width:min(1160px,92vw);margin-inline:auto;border-radius:32px;padding:clamp(60px,9vw,124px) clamp(22px,6vw,90px);background:radial-gradient(120% 150% at 8% 0%,#fff 0%,var(--blush) 34%,var(--champ) 100%)}
+.cta-card h2{font-size:clamp(2.5rem,6.4vw,5.2rem);max-width:13ch;margin-inline:auto}
+.cta-card .lead{color:#5b4a50;max-width:50ch;margin-inline:auto}
+.cta-card .cta-in{position:relative}
+.cta-card .cta-btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:1.8rem}
+.cta-card .btn-primary{background:var(--ink);color:#fff;box-shadow:0 14px 34px -14px rgba(20,20,20,.6)}
+.cta-card .btn-primary:hover{background:var(--coral)}
+.cta-card .notes{position:absolute;margin:0;color:var(--rose);opacity:.5}
+.cta-card .cn1{width:120px;height:110px;left:5%;bottom:12%}
+.cta-card .cn2{width:84px;height:76px;right:7%;top:14%}
+@media(max-width:700px){.cta-card .cn1{display:none}.cta-card .cn2{width:56px;height:50px;right:5%;top:6%}}
+
+@media(hover:hover) and (pointer:fine){.js-anim .btn[data-mag]{transition:background .3s,box-shadow .35s,color .3s}}
+@media (prefers-reduced-motion:reduce){.js .vhero [data-h]{opacity:1}}</style>
 
 <!-- SEO Meta Tags -->
 <title>Cheryl Christine | Hilton Head Pianist, Jazz Singer &amp; Live Music</title>
@@ -322,6 +433,7 @@
   });
 })();
 </script>
+<script src="https://paymegpt.com/widget.js" data-widget="48613289" async></script>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -343,41 +455,58 @@
 <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button></div></div>
 <div class="drawer" id="drawer"><div><nav aria-label="Mobile"><a href="./">Home</a><a href="schedule/">Schedule</a><a href="about/">About</a><a href="music/">Music</a><a href="private-events/">Private Events</a><a href="contact/">Contact</a><a href="book/">Book Cheryl</a></nav></div></div></header>
 <main id="main">
-<section class="hero" data-section="hero"><div class="wrap hero-grid">
-<div><span class="eyebrow" data-reveal>Hilton Head Island · Live Music</span>
-<h1 data-reveal>Cheryl Christine<span>Pianist, jazz singer, flutist and composer. A Lowcountry favorite since 1987.</span></h1>
-<p class="lead" data-reveal>Big Band swing, the Great American Songbook, Etta James to Alicia Keys. Catch Cheryl live most Friday and Saturday nights at Bistro 17 in Shelter Cove, or bring the cabaret to your next private event.</p>
-<div class="ctas" data-reveal><a class="btn btn-primary" href="schedule/">See the Schedule</a><a class="btn btn-ghost" href="book/">Book Cheryl</a></div></div>
-<div class="hero-photo" data-reveal><img data-parallax src="https://paymegpt.com/objects/quick-uploads/2/4d06a03881e930ed.jpg" alt="Cheryl Christine, Hilton Head Island pianist and jazz singer" width="1217" height="1922" fetchpriority="high">
-<div class="hero-badge"><b>39 years</b>on the Hilton Head stage</div></div>
-</div></section>
+<section class="vhero" data-section="hero">
+<div class="hero-media" aria-hidden="true"><div class="hm-in"><video autoplay muted loop playsinline preload="auto" tabindex="-1" disablepictureinpicture disableremoteplayback><source src="https://paymegpt.com/objects/quick-uploads/2/067e7080cc56f95d.mov"></video></div></div>
+<div class="vhero-inner">
+<span class="eyebrow" data-h>Hilton Head Island · Live Music</span>
+<h1 class="vhero-title"><span class="hl" data-h>Cheryl</span> <span class="hl" data-h>Christine</span> <span class="vhero-sub" data-h>Pianist, jazz singer, flutist and composer. A Lowcountry favorite since 1987.</span></h1>
+<div class="vhero-foot">
+<p class="lead" data-h>Big Band swing, the Great American Songbook, Etta James to Alicia Keys. Catch Cheryl live most Friday and Saturday nights at Bistro 17 in Shelter Cove, or bring the cabaret to your next private event.</p>
+<div class="ctas" data-h><a class="btn btn-primary" data-mag href="schedule/">See the Schedule</a><a class="btn btn-ghost" data-mag href="book/">Book Cheryl</a></div>
+</div></div></section>
 
-<section class="panel" style="border-radius:0" data-section="next-shows"><div class="wrap">
-<div class="sec-head"><div><span class="eyebrow" data-reveal>Upcoming</span><h2 data-reveal>Where to hear Cheryl next</h2></div><a class="btn btn-ghost" href="schedule/" data-reveal>Full schedule &rarr;</a></div>
+<div class="mq" aria-hidden="true"><div class="mq-track"><div class="mq-group"><span>Big Band swing</span><i>&#9834;&#xFE0E;</i><span>The Great American Songbook</span><i>&#9834;&#xFE0E;</i><span>Etta James to Alicia Keys</span><i>&#9834;&#xFE0E;</i><span>Piano</span><i>&#9834;&#xFE0E;</i><span>Jazz vocals</span><i>&#9834;&#xFE0E;</i><span>Flute</span><i>&#9834;&#xFE0E;</i><span>Cabaret</span><i>&#9834;&#xFE0E;</i></div></div></div>
+
+<section class="shows" data-section="next-shows"><div class="wrap">
+<div class="sec-head"><div><span class="eyebrow" data-reveal>Upcoming</span><h2 data-split>Where to hear Cheryl next</h2></div><div data-reveal><a class="btn btn-ghost" data-mag href="schedule/">Full schedule &rarr;</a></div></div>
 <div class="next-grid" id="next-grid"><article class="gig-card" data-date="2026-11-27" data-reveal><div class="gimg"><img src="https://paymegpt.com/objects/generated-images/2/1795804464344-72e94cfe901fc199.jpg" alt="Cheryl Christine performing live at Bistro 17" loading="lazy" width="1536" height="864"></div><div class="gbody"><div class="datebox"><div class="m">Nov</div><div class="d">27</div><div class="w">Fri</div></div><div><h3>Bistro 17</h3><p>6 PM to 9 PM · Shelter Cove, Hilton Head</p></div></div></article><article class="gig-card" data-date="2026-11-28" data-reveal><div class="gimg"><img src="https://paymegpt.com/objects/generated-images/2/1795804491671-d8c1eb409c4c4632.jpg" alt="Cheryl Christine performing at a private event, Berkeley Hall Tree Lighting" loading="lazy" width="1536" height="864"></div><div class="gbody"><div class="datebox"><div class="m">Nov</div><div class="d">28</div><div class="w">Sat</div></div><div><h3>Berkeley Hall Tree Lighting</h3><p>Time to be announced · Bluffton</p></div></div></article><article class="gig-card" data-date="2026-12-04" data-reveal><div class="gimg"><img src="https://paymegpt.com/objects/generated-images/2/1795804491671-d8c1eb409c4c4632.jpg" alt="Cheryl Christine performing at a private event, Private Party" loading="lazy" width="1536" height="864"></div><div class="gbody"><div class="datebox"><div class="m">Dec</div><div class="d">4</div><div class="w">Fri</div></div><div><h3>Private Party</h3><p>Time to be announced</p></div></div></article><article class="gig-card" data-date="2026-12-05" data-reveal><div class="gimg"><img src="https://paymegpt.com/objects/generated-images/2/1795804464344-72e94cfe901fc199.jpg" alt="Cheryl Christine performing live at Bistro 17" loading="lazy" width="1536" height="864"></div><div class="gbody"><div class="datebox"><div class="m">Dec</div><div class="d">5</div><div class="w">Sat</div></div><div><h3>Bistro 17</h3><p>6 PM to 9 PM · Shelter Cove, Hilton Head</p></div></div></article><article class="gig-card" data-date="2026-12-09" data-reveal><div class="gimg"><img src="https://paymegpt.com/objects/generated-images/2/1795804491671-d8c1eb409c4c4632.jpg" alt="Cheryl Christine performing at a private event, Tidepointe" loading="lazy" width="1536" height="864"></div><div class="gbody"><div class="datebox"><div class="m">Dec</div><div class="d">9</div><div class="w">Wed</div></div><div><h3>Tidepointe</h3><p>5 PM to 6 PM · Hilton Head Island</p></div></div></article><article class="gig-card" data-date="2026-12-11" data-reveal><div class="gimg"><img src="https://paymegpt.com/objects/generated-images/2/1795804464344-72e94cfe901fc199.jpg" alt="Cheryl Christine performing live at Bistro 17" loading="lazy" width="1536" height="864"></div><div class="gbody"><div class="datebox"><div class="m">Dec</div><div class="d">11</div><div class="w">Fri</div></div><div><h3>Bistro 17</h3><p>6 PM to 9 PM · Shelter Cove, Hilton Head</p></div></div></article></div></div></section>
 
-<section data-section="welcome"><div class="wrap split">
-<div class="media" data-reveal><img src="https://paymegpt.com/objects/quick-uploads/2/c0bdd4ade1483159.jpg" alt="Cheryl Christine, Hilton Head Island pianist and singer, seated at her grand piano in a lace top" loading="lazy" width="1254" height="1254" style="aspect-ratio:1/1;object-fit:cover"></div>
-<div><span class="eyebrow" data-reveal>Welcome</span><h2 data-reveal>Life really is a cabaret</h2>
+<section class="welcome" data-section="welcome"><div class="wrap split">
+<div class="collage" data-reveal>
+<div class="c-main"><img src="https://paymegpt.com/objects/quick-uploads/2/c0bdd4ade1483159.jpg" alt="Cheryl Christine, Hilton Head Island pianist and singer, seated at her grand piano in a lace top" loading="lazy" width="1254" height="1254">
+<div class="c-badge"><b><span data-count>39</span> years</b>on the Hilton Head stage</div></div>
+</div>
+<div><span class="eyebrow" data-reveal>Welcome</span><h2 data-split>Life really is a cabaret</h2>
 <p data-reveal>Cheryl Christine has been entertaining locals and visitors on Hilton Head Island and across the Lowcountry for about 39 years, driven by a simple philosophy: find the common ground with the audience.</p>
 <p data-reveal>The Minnesota-born blonde sings and plays the piano with a unique blend of tender finesse and barrelhouse gusto. She co-owned Casablanca Piano Bar, ran Cheryl's LeCabaret Piano Bar for a decade, and still sings with the Hilton Head Big Band.</p>
-<p data-reveal><a href="about/">Read Cheryl's story &rarr;</a></p></div></div></section>
+<p data-reveal><a class="more" href="about/">Read Cheryl's story &rarr;</a></p></div></div></section>
 
 <section class="band" data-section="quote"><div class="bg" style="background-image:url('https://paymegpt.com/objects/quick-uploads/2/518b7f6c763b8756.jpg')"></div>
-<div class="inner" data-reveal><blockquote>"The songs are all about emotional places we've all been. The gift of music creates a bond like no other."</blockquote><cite>Cheryl Christine</cite></div></section>
+<div class="inner"><blockquote>"The songs are all about emotional places we've all been. The gift of music creates a bond like no other."</blockquote><cite data-reveal>Cheryl Christine</cite></div></section>
 
-<section data-section="video"><div class="wrap split rev">
-<div class="media" style="background:none" data-reveal><div class="video" data-yt="HNuWHeMzgyQ" data-title="If I Ain't Got You, Cheryl Christine" role="button" tabindex="0" aria-label="Play video: Cheryl Christine performs If I Ain't Got You">
+<section class="watch" data-section="video">
+<div class="head"><span class="eyebrow" data-reveal>Watch</span><h2 data-split>Hear the voice</h2><p data-reveal>Cheryl's take on Alicia Keys' "If I Ain't Got You." Then come hear it in person, with a glass of wine and the harbor at sunset.</p></div>
+<div class="stage"><div class="video" data-yt="HNuWHeMzgyQ" data-title="If I Ain't Got You, Cheryl Christine" role="button" tabindex="0" aria-label="Play video: Cheryl Christine performs If I Ain't Got You">
 <img src="https://paymegpt.com/objects/quick-uploads/2/61a8b9ff5bcb1b71.jpg" alt="Cheryl Christine at the piano performing If I Ain't Got You" loading="lazy" width="480" height="360"><span class="play"><svg viewBox="0 0 24 24"><path d="M5 3l16 9-16 9z"/></svg></span></div></div>
-<div><span class="eyebrow" data-reveal>Watch</span><h2 data-reveal>Hear the voice</h2><p data-reveal>Cheryl's take on Alicia Keys' "If I Ain't Got You." Then come hear it in person, with a glass of wine and the harbor at sunset.</p>
-<div class="chips" data-reveal><a class="chip" href="https://open.spotify.com/artist/2Xo7rwdsXw3AvjlxzznTRM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1DB954"/><g fill="none" stroke="#000" stroke-linecap="round"><path d="M5.9 9.1c4.2-1.2 8.9-.9 12.4 1.2" stroke-width="1.9"/><path d="M6.6 12.4c3.5-1 7.4-.7 10.5 1.1" stroke-width="1.6"/><path d="M7.3 15.4c2.9-.8 5.8-.5 8.5.9" stroke-width="1.3"/></g></svg>Listen on Spotify</a><a class="chip" href="https://www.youtube.com/@cherylchristine" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4.4" width="22" height="15.2" rx="4.4" fill="#FF0000"/><path d="M9.8 8.9v6.2l5.4-3.1z" fill="#fff"/></svg>YouTube channel</a><a class="chip" href="music/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#a24a6b" d="M9 3v11.3a3.4 3.4 0 1 0 2 3.1V8h6V3z"/></svg>Music &amp; songbook</a></div></div></div></section>
+<div class="chips" data-reveal><a class="chip" href="https://open.spotify.com/artist/2Xo7rwdsXw3AvjlxzznTRM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1DB954"/><g fill="none" stroke="#000" stroke-linecap="round"><path d="M5.9 9.1c4.2-1.2 8.9-.9 12.4 1.2" stroke-width="1.9"/><path d="M6.6 12.4c3.5-1 7.4-.7 10.5 1.1" stroke-width="1.6"/><path d="M7.3 15.4c2.9-.8 5.8-.5 8.5.9" stroke-width="1.3"/></g></svg>Listen on Spotify</a><a class="chip" href="https://www.youtube.com/@cherylchristine" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4.4" width="22" height="15.2" rx="4.4" fill="#FF0000"/><path d="M9.8 8.9v6.2l5.4-3.1z" fill="#fff"/></svg>YouTube channel</a><a class="chip" href="music/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#D98BA3" d="M9 3v11.3a3.4 3.4 0 1 0 2 3.1V8h6V3z"/></svg>Music &amp; songbook</a></div></section>
 
-<section class="panel" style="border-radius:0" data-section="testimonial"><div class="narrow" style="text-align:center">
+<section class="kind" data-section="testimonial"><div class="narrow">
 <span class="eyebrow" data-reveal>Kind words</span>
+<span class="mark" aria-hidden="true" data-reveal>&ldquo;</span>
 <p class="quote" data-reveal>"With her incredible voice and passion for music, Cheryl Christine is one of the top performers in Hilton Head Island and the Lowcountry. Don't miss your chance to see her in action!"</p>
 <p class="quote-by" data-reveal>R. Baggott</p></div></section>
-<section class="cta-final"><div class="narrow" data-reveal><span class="eyebrow">Book Cheryl Christine</span><h2>Make your next event unforgettable</h2><p class="lead">Weddings, private parties, holiday gatherings and club socials across Hilton Head, Bluffton and the Lowcountry.</p>
-<div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:1.6rem"><a class="btn btn-primary" href="book/">Request a Date</a><a class="btn btn-ghost" href="tel:+18433847730">Call 843-384-7730</a></div></div></section></main>
+
+<section class="cta-final" data-section="book"><div class="cta-card" data-reveal>
+<svg class="notes cn1" viewBox="0 0 44 40" aria-hidden="true"><g fill="currentColor">
+<path class="n1" d="M8 30a4 3 0 1 1-1-2.4V8l10-3v17a4 3 0 1 1-1.4-2.4V8.6L8.6 10.8V30z"/>
+<path class="n2" d="M30 26a3.4 2.6 0 1 1-1.2-2V6h1.4c.4 3 3.6 3.6 4.6 7-2-2-3-2-4.8-2.2V26z"/>
+<path class="n3" d="M40 16a2.6 2 0 1 1-1-1.6V3h1.1v13z"/></g></svg>
+<svg class="notes cn2" viewBox="0 0 44 40" aria-hidden="true"><g fill="currentColor">
+<path class="n1" d="M8 30a4 3 0 1 1-1-2.4V8l10-3v17a4 3 0 1 1-1.4-2.4V8.6L8.6 10.8V30z"/>
+<path class="n2" d="M30 26a3.4 2.6 0 1 1-1.2-2V6h1.4c.4 3 3.6 3.6 4.6 7-2-2-3-2-4.8-2.2V26z"/>
+<path class="n3" d="M40 16a2.6 2 0 1 1-1-1.6V3h1.1v13z"/></g></svg>
+<div class="cta-in"><span class="eyebrow">Book Cheryl Christine</span><h2>Make your next event unforgettable</h2><p class="lead">Weddings, private parties, holiday gatherings and club socials across Hilton Head, Bluffton and the Lowcountry.</p>
+<div class="cta-btns"><a class="btn btn-primary" data-mag href="book/">Request a Date</a><a class="btn btn-ghost" data-mag href="tel:+18433847730">Call 843-384-7730</a></div></div></div></section></main>
 <footer class="site-footer"><div class="wrap">
 <div class="fgrid">
 <div><a class="brand" href="./"><span class="mono">CC</span><svg class="notes" viewBox="0 0 44 40" aria-hidden="true"><g fill="currentColor">
@@ -401,12 +530,14 @@
 <script>window.addEventListener('DOMContentLoaded',function(){
 (function(){
 var d=document,h=d.documentElement,rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var fine=window.matchMedia('(hover:hover) and (pointer:fine)').matches,heroTl=null,heroGo=false;
+function kick(){h.classList.add('loaded');if(heroGo)return;heroGo=true;if(heroTl)heroTl.play();else h.classList.add('hero-in')}
 // preloader once per session
 try{if(sessionStorage.getItem('cc_pl')){h.classList.add('no-pl')}else{sessionStorage.setItem('cc_pl','1')}}catch(e){}
-window.addEventListener('load',function(){setTimeout(function(){h.classList.add('loaded')},h.classList.contains('no-pl')?0:650)});
-setTimeout(function(){h.classList.add('loaded')},2500);
+window.addEventListener('load',function(){setTimeout(kick,h.classList.contains('no-pl')?0:650)});
+setTimeout(kick,2500);
 // header border + mobile menu
-var hdr=d.querySelector('.site-header');function onS(){hdr&&hdr.classList.toggle('scrolled',window.scrollY>8)}window.addEventListener('scroll',onS,{passive:true});onS();
+var hdr=d.querySelector('.site-header'),tcm=d.querySelector('meta[name="theme-color"]');function onS(){var s=window.scrollY>8;hdr&&hdr.classList.toggle('scrolled',s);}window.addEventListener('scroll',onS,{passive:true});onS();
 var mb=d.querySelector('.menu-btn');mb&&mb.addEventListener('click',function(){var o=h.classList.toggle('menu-open');mb.setAttribute('aria-expanded',o)});
 // hide past gigs, fill next-show bar
 var today=new Date();today.setHours(0,0,0,0);
@@ -431,13 +562,14 @@ function dbox(dt){return '<div class="datebox"><div class="m">'+MON[dt.getMonth(
 function isPub(g){return String(g['Public or Private']||'').toLowerCase().indexOf('pub')===0}
 function imgs(g){var k=isPub(g)?'Public':'Private';var p=String(g.Photo||'').trim();return p&&/^https?:/.test(p)?[p,p]:DIMG[k]}
 function tel(g){var m=/(\d{3})\D{0,2}(\d{3})\D?(\d{4})/.exec(g.Notes||'');return m?'+1'+m[1]+m[2]+m[3]:''}
+function revealNew(g){if(!window.gsap||!window.ScrollTrigger||!h.classList.contains('js-anim'))return;var k=[].slice.call(g.children);gsap.set(k,{opacity:0,y:28});ScrollTrigger.batch(k,{start:'top 94%',once:true,onEnter:function(b){gsap.to(b,{opacity:1,y:0,duration:.9,ease:'power3.out',stagger:.1,overwrite:true})}})}
 function iso(dt){return dt.getFullYear()+'-'+('0'+(dt.getMonth()+1)).slice(-2)+'-'+('0'+dt.getDate()).slice(-2)}
 fetch(FEED,{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){
  if(!j||!j.data)return;
  var gigs=j.data.filter(function(g){var dt=pdate(g.Date);g._dt=dt;return dt&&dt>=today&&String(g.Hidden||'').toLowerCase()!=='yes'&&g.Venue}).sort(function(a,b){return a._dt-b._dt||String(a.Start).localeCompare(String(b.Start))});
  if(!gigs.length)return;
  var grid=d.getElementById('next-grid');
- if(grid){grid.innerHTML=gigs.slice(0,3).map(function(g){var where=[g.City].filter(Boolean).join('');return '<article class="gig-card"><div class="gimg"><img src="'+esc(imgs(g)[1])+'" alt="Cheryl Christine performing at '+esc(g.Venue)+'" loading="lazy"></div><div class="gbody">'+dbox(g._dt)+'<div><h3>'+esc(g.Venue)+'</h3><p>'+trng(g)+(where?' · '+esc(where):'')+'</p></div></div></article>'}).join('')}
+ if(grid){grid.innerHTML=gigs.slice(0,3).map(function(g){var where=[g.City].filter(Boolean).join('');return '<article class="gig-card"><div class="gimg"><img src="'+esc(imgs(g)[1])+'" alt="Cheryl Christine performing at '+esc(g.Venue)+'" loading="lazy"></div><div class="gbody">'+dbox(g._dt)+'<div><h3>'+esc(g.Venue)+'</h3><p>'+trng(g)+(where?' · '+esc(where):'')+'</p></div></div></article>'}).join('');revealNew(grid)}
  var list=d.getElementById('gig-list');
  if(list){var html='',cur='';gigs.forEach(function(g){var key=g._dt.getFullYear()+'-'+g._dt.getMonth();if(key!==cur){if(cur)html+='</div></div>';cur=key;html+='<div class="month"><h2>'+MONL[g._dt.getMonth()]+' <small>'+g._dt.getFullYear()+'</small></h2><div class="rows">'}
   var pub=isPub(g),ph=tel(g),where=[g.Address,g.City].filter(Boolean).join(', ');
@@ -459,6 +591,14 @@ if(!vt&&!rm){d.addEventListener('click',function(e){var a=e.target.closest('a');
  if(!/^https?:/.test(u)||u.indexOf('#')===0)return;try{var U=new URL(u,location.href);if(U.host!==location.host)return}catch(_){return}
  e.preventDefault();h.classList.add('leaving');setTimeout(function(){location.href=u},200)});
  window.addEventListener('pageshow',function(){h.classList.remove('leaving')})}
+// hero video: silent loop, fades in once it is really playing, pauses off screen
+var hv=d.querySelector('.vhero video');
+if(hv){hv.muted=true;hv.defaultMuted=true;
+ if(rm){hv.removeAttribute('autoplay');hv.pause();h.classList.add('no-vid')}
+ else{var hvTry=function(){var p=hv.play();if(p&&p.catch)p.catch(function(){if(!hv.classList.contains('on'))h.classList.add('no-vid')})};
+  hv.addEventListener('playing',function(){hv.classList.add('on')});if(!hv.paused&&hv.readyState>2)hv.classList.add('on');hvTry();
+  setTimeout(function(){if(!hv.classList.contains('on'))h.classList.add('no-vid')},3500);
+  if('IntersectionObserver' in window)new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting)hvTry();else hv.pause()})},{threshold:.02}).observe(hv)}}
 if(rm)return;
 // Lenis + GSAP
 function start(){if(!window.gsap||!window.ScrollTrigger)return;gsap.registerPlugin(ScrollTrigger);h.classList.add('js-anim');
@@ -466,6 +606,54 @@ function start(){if(!window.gsap||!window.ScrollTrigger)return;gsap.registerPlug
  ScrollTrigger.batch('[data-reveal]',{start:'top 88%',once:true,onEnter:function(b){gsap.to(b,{opacity:1,y:0,duration:.9,ease:'power3.out',stagger:.08,overwrite:true})}});
  gsap.utils.toArray('.band .bg').forEach(function(bg){gsap.fromTo(bg,{yPercent:-10},{yPercent:10,ease:'none',scrollTrigger:{trigger:bg.parentNode,start:'top bottom',end:'bottom top',scrub:true}})});
  gsap.utils.toArray('[data-parallax]').forEach(function(el){gsap.fromTo(el,{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:el.parentNode,start:'top bottom',end:'bottom top',scrub:true}})});
+ // ---- home v2 ----
+ // hero entrance: plays once the preloader lifts
+ var ht=d.querySelector('.vhero-title'),hls=gsap.utils.toArray('.vhero-title .hl'),chars=[];
+ if(ht){ht.setAttribute('aria-label',ht.textContent.replace(/\s+/g,' ').trim());
+  hls.forEach(function(el){var t=el.textContent;el.textContent='';el.setAttribute('aria-hidden','true');t.split('').forEach(function(c){var s=d.createElement('span');s.className='ch';s.textContent=c;el.appendChild(s);chars.push(s)})});
+  gsap.set(hls,{opacity:1});
+  heroTl=gsap.timeline({paused:true,defaults:{ease:'power4.out'}})
+   .fromTo('.hm-in',{scale:1.14},{scale:1,duration:2.6,ease:'power2.out'},0)
+   .fromTo('.vhero .eyebrow',{opacity:0,y:14},{opacity:1,y:0,duration:.8},.1)
+   .fromTo(chars,{opacity:0,yPercent:70,rotate:6,transformOrigin:'0% 100%'},{opacity:1,yPercent:0,rotate:0,duration:1.15,stagger:.045},.18)
+   .fromTo('.vhero-sub',{opacity:0,y:20},{opacity:1,y:0,duration:.9},.85)
+   .fromTo('.vhero .lead',{opacity:0,y:20},{opacity:1,y:0,duration:.9},1)
+   .fromTo('.vhero .ctas',{opacity:0,y:20},{opacity:1,y:0,duration:.9},1.12);
+  if(heroGo)heroTl.play();
+}
+ // setlist ribbon: endless loop that speeds up with the scroll
+ var mt=d.querySelector('.mq-track');
+ if(mt&&mt.children[0]){var g0=mt.children[0];for(var mi=0;mi<3;mi++)mt.appendChild(g0.cloneNode(true));
+  var mtw=gsap.to(mt,{xPercent:-50,ease:'none',duration:48,repeat:-1});
+  ScrollTrigger.create({start:0,end:'max',onUpdate:function(s){var b=Math.min(Math.abs(s.getVelocity())/280,5);gsap.killTweensOf(mtw);gsap.timeline().to(mtw,{timeScale:1+b,duration:.2}).to(mtw,{timeScale:1,duration:.9})}})}
+ // headings rise word by word
+ gsap.utils.toArray('[data-split]').forEach(function(el){var ws=el.textContent.trim().split(/\s+/);
+  el.innerHTML=ws.map(function(w){return '<span class="w"><span class="wi">'+esc(w)+'</span></span>'}).join(' ');
+  gsap.fromTo(el.querySelectorAll('.wi'),{yPercent:118},{yPercent:0,duration:1.05,ease:'power4.out',stagger:.07,scrollTrigger:{trigger:el,start:'top 88%',once:true}})});
+ // quote lights up word by word as it scrolls through
+ var bq=d.querySelector('.band blockquote');
+ if(bq){bq.innerHTML=bq.textContent.trim().split(/\s+/).map(function(w){return '<span class="qw">'+esc(w)+'</span>'}).join(' ');
+  gsap.fromTo(bq.querySelectorAll('.qw'),{opacity:.2},{opacity:1,ease:'none',stagger:.1,scrollTrigger:{trigger:bq.closest('.band'),start:'top 72%',end:'center 42%',scrub:true}})}
+ // count up
+ gsap.utils.toArray('[data-count]').forEach(function(el){var n=+el.textContent||0,o={v:0};
+  gsap.to(o,{v:n,duration:1.8,ease:'power2.out',snap:{v:1},onUpdate:function(){el.textContent=o.v},scrollTrigger:{trigger:el,start:'top 92%',once:true}})});
+ // layered photo drift
+ gsap.utils.toArray('[data-par]').forEach(function(el){var a=+el.getAttribute('data-par')||8;
+  gsap.fromTo(el,{yPercent:a},{yPercent:-a,ease:'none',scrollTrigger:{trigger:el.parentNode,start:'top bottom',end:'bottom top',scrub:true}})});
+ // video grows into place
+ var wv=d.querySelector('.watch .video');
+ if(wv)gsap.fromTo(wv,{scale:.84,opacity:.45},{scale:1,opacity:1,ease:'none',scrollTrigger:{trigger:wv.parentNode,start:'top 96%',end:'top 40%',scrub:true}});
+ if(fine){
+  // magnetic buttons
+  gsap.utils.toArray('[data-mag]').forEach(function(b){var xt=gsap.quickTo(b,'x',{duration:.5,ease:'power3'}),yt=gsap.quickTo(b,'y',{duration:.5,ease:'power3'});
+   b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();xt((e.clientX-r.left-r.width/2)*.28);yt((e.clientY-r.top-r.height/2)*.4)});
+   b.addEventListener('mouseleave',function(){xt(0);yt(0)})});
+  // show cards tilt toward the pointer (delegated, so cards from the Sheet feed get it too)
+  var ng=d.getElementById('next-grid');
+  if(ng){var tc0=null,rst=function(){if(tc0){gsap.to(tc0,{rotationX:0,rotationY:0,y:0,duration:.7,ease:'power3.out',overwrite:'auto'});tc0=null}};
+   ng.addEventListener('pointermove',function(e){var c=e.target.closest('.gig-card');if(c!==tc0)rst();if(!c)return;tc0=c;var r=c.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;
+    gsap.to(c,{rotationY:px*7,rotationX:-py*7,y:-5,transformPerspective:900,duration:.5,ease:'power3.out',overwrite:'auto'})});
+   ng.addEventListener('pointerleave',rst)}}
  ScrollTrigger.refresh()}
 if(document.readyState!=='loading')start();else d.addEventListener('DOMContentLoaded',start);
 })();
