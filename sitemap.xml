@@ -1,38 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://cherylchristine.com/contact/</loc>
-    <lastmod>2026-12-03T05:03:43.557Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://cherylchristine.com/private-events/</loc>
-    <lastmod>2026-12-03T05:03:26.357Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://cherylchristine.com/book/</loc>
-    <lastmod>2026-12-03T05:03:13.608Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://cherylchristine.com/music/</loc>
-    <lastmod>2026-12-03T05:03:05.113Z</lastmod>
+    <loc>https://cherylchristine.com/</loc>
+    <lastmod>2026-12-04T07:16:24.734Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://cherylchristine.com/about/</loc>
-    <lastmod>2026-12-03T05:02:56.878Z</lastmod>
+    <lastmod>2026-12-03T17:04:48.582Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://cherylchristine.com/schedule/</loc>
-    <lastmod>2026-12-03T05:02:42.599Z</lastmod>
+    <lastmod>2026-12-03T17:04:48.244Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://cherylchristine.com/</loc>
-    <lastmod>2026-12-03T05:02:28.467Z</lastmod>
+    <loc>https://cherylchristine.com/music/</loc>
+    <lastmod>2026-12-03T17:04:48.103Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cherylchristine.com/book/</loc>
+    <lastmod>2026-12-03T17:04:47.814Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cherylchristine.com/private-events/</loc>
+    <lastmod>2026-12-03T17:04:47.788Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cherylchristine.com/contact/</loc>
+    <lastmod>2026-12-03T17:04:47.264Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
